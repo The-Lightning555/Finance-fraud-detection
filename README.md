@@ -1,4 +1,4 @@
-# NeedleScope: Credit Card Fraud Detection on Highly Imbalanced Data
+# Credit Card Fraud Detection on Highly Imbalanced Data
 
 > Finding the needle in the haystack: an end-to-end **machine learning fraud detection system** that handles **extreme class imbalance (0.17% fraud)** using SMOTE, class weighting, XGBoost and LightGBM, tunes the decision threshold with **PR-AUC and cost-based analysis**, explains predictions with **SHAP**, and serves them through **FastAPI**, **Streamlit** and **Docker**.
 
